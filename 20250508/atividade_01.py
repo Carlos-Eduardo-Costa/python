@@ -1,0 +1,6 @@
+animal=str("macaco")
+meses=int(6)
+reais=float(1.25)
+messimelhor=bool (False)
+crisgoat=bool (True)
+print("animal:", animal,"meses:", meses,"money:", reais,"messi é o melhor?:", messimelhor,"cr7 é o verdadeiro goat?", crisgoat)

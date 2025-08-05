@@ -1,0 +1,6 @@
+base= float(input("Digite a base do retângulo: "))
+altura= float(input("Digite a altura do retângulo: "))
+peri= (altura*2)+ (base*2)
+area= (base*altura)
+print(f"O perímetro do retângulo de base {base} e altura {altura} é {peri}.")
+print(f"A área do retângulo de base {base} e altura {altura} é {area}.")
